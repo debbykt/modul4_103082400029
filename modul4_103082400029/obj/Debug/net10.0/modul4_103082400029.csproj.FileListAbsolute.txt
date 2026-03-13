@@ -1,0 +1,15 @@
+D:\TJ Modul 4\modul4_103082400029\modul4_103082400029\bin\Debug\net10.0\modul4_103082400029.exe
+D:\TJ Modul 4\modul4_103082400029\modul4_103082400029\bin\Debug\net10.0\modul4_103082400029.deps.json
+D:\TJ Modul 4\modul4_103082400029\modul4_103082400029\bin\Debug\net10.0\modul4_103082400029.runtimeconfig.json
+D:\TJ Modul 4\modul4_103082400029\modul4_103082400029\bin\Debug\net10.0\modul4_103082400029.dll
+D:\TJ Modul 4\modul4_103082400029\modul4_103082400029\bin\Debug\net10.0\modul4_103082400029.pdb
+D:\TJ Modul 4\modul4_103082400029\modul4_103082400029\obj\Debug\net10.0\modul4_103082400029.GeneratedMSBuildEditorConfig.editorconfig
+D:\TJ Modul 4\modul4_103082400029\modul4_103082400029\obj\Debug\net10.0\modul4_103082400029.AssemblyInfoInputs.cache
+D:\TJ Modul 4\modul4_103082400029\modul4_103082400029\obj\Debug\net10.0\modul4_103082400029.AssemblyInfo.cs
+D:\TJ Modul 4\modul4_103082400029\modul4_103082400029\obj\Debug\net10.0\modul4_103082400029.csproj.CoreCompileInputs.cache
+D:\TJ Modul 4\modul4_103082400029\modul4_103082400029\obj\Debug\net10.0\modul4_103082400029.sourcelink.json
+D:\TJ Modul 4\modul4_103082400029\modul4_103082400029\obj\Debug\net10.0\modul4_103082400029.dll
+D:\TJ Modul 4\modul4_103082400029\modul4_103082400029\obj\Debug\net10.0\refint\modul4_103082400029.dll
+D:\TJ Modul 4\modul4_103082400029\modul4_103082400029\obj\Debug\net10.0\modul4_103082400029.pdb
+D:\TJ Modul 4\modul4_103082400029\modul4_103082400029\obj\Debug\net10.0\modul4_103082400029.genruntimeconfig.cache
+D:\TJ Modul 4\modul4_103082400029\modul4_103082400029\obj\Debug\net10.0\ref\modul4_103082400029.dll
