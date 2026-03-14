@@ -23,6 +23,15 @@ namespace modul4_103082400029
             Console.WriteLine("Kode Melon : " + kode.getKodeBuah("Melon"));
             Console.WriteLine("Kode Semangka : " + kode.getKodeBuah("Semangka"));
 
+
+            PosisiKarakterGame karakter = new PosisiKarakterGame();
+
+            karakter.TombolS();
+            karakter.TombolW();
+            karakter.TombolW();
+            karakter.TombolS();
+            karakter.TombolX();
+
             Console.ReadLine();
         }
     }

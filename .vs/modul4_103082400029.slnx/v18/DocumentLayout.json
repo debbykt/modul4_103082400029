@@ -9,6 +9,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{6A85E91F-4DEC-9279-AF2A-6FE93F44139C}|modul4_103082400029\\modul4_103082400029.csproj|d:\\tj modul 4\\modul4_103082400029\\modul4_103082400029\\kodebuah.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6A85E91F-4DEC-9279-AF2A-6FE93F44139C}|modul4_103082400029\\modul4_103082400029.csproj|solutionrelative:modul4_103082400029\\kodebuah.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A85E91F-4DEC-9279-AF2A-6FE93F44139C}|modul4_103082400029\\modul4_103082400029.csproj|d:\\tj modul 4\\modul4_103082400029\\modul4_103082400029\\posisikaraktergame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A85E91F-4DEC-9279-AF2A-6FE93F44139C}|modul4_103082400029\\modul4_103082400029.csproj|solutionrelative:modul4_103082400029\\posisikaraktergame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,8 +22,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PosisiKarakterGame.cs",
+              "DocumentMoniker": "D:\\TJ Modul 4\\modul4_103082400029\\modul4_103082400029\\PosisiKarakterGame.cs",
+              "RelativeDocumentMoniker": "modul4_103082400029\\PosisiKarakterGame.cs",
+              "ToolTip": "D:\\TJ Modul 4\\modul4_103082400029\\modul4_103082400029\\PosisiKarakterGame.cs",
+              "RelativeToolTip": "modul4_103082400029\\PosisiKarakterGame.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T04:06:18.334Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
@@ -41,7 +58,7 @@
               "RelativeDocumentMoniker": "modul4_103082400029\\Program.cs",
               "ToolTip": "D:\\TJ Modul 4\\modul4_103082400029\\modul4_103082400029\\Program.cs",
               "RelativeToolTip": "modul4_103082400029\\Program.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAwAAABPAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-13T03:18:27.589Z",
               "EditorCaption": ""
